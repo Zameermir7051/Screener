@@ -1,0 +1,22 @@
+{
+  "tickers": [
+    "RELIANCE.NS",
+    "TCS.NS",
+    "HDFCBANK.NS",
+    "INFY.NS",
+    "TATAMOTORS.NS",
+    "ASHOKLEY.NS",
+    "BEL.NS",
+    "TRENT.NS",
+    "ZOMATO.NS",
+    "BSE.NS"
+  ],
+  "thresholds": {
+    "rsi_period": 14,
+    "rsi_oversold": 35,
+    "rsi_overbought": 70,
+    "volume_spike_multiplier": 1.6,
+    "earnings_lookahead_days": 7
+  },
+  "include_quiet_watchlist": true
+}
